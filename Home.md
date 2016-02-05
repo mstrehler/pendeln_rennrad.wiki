@@ -22,7 +22,7 @@ Möglichkeit der Reparatur unterwegs oder am Zielort (Arbeitsplatz, zu Hause). M
 Wenn man jeden Tag eine sportliche Leistung erbringen muss, stellt sich die Frage nach einer entsprechenden Regeneration. Wenn die Regeneration ausbleibt, fehlt irgendwann die Leistung.
 Nahrungs- und Flüssigkeitsaufnahme: Auf eine entsprechende Menge an Kohlenhydraten und Proteinen (Muskelreparatur) muss geachtet werden. Den Flüssigkeitsverlust muss ausgeglichen werden.
 Alkohol verzögert die Regeneration. Man sollte deshalb darauf verzichten.
-Das Rennrad muss regelmässig gewartet werden. Kleine Reperaturen deshalb gleich am Abend machen, am Wochenenden oder freien Tagen einen umfassenden Check (Bremsen, Kette) und Unterhaltsarbeiten. Je länger man mit Wartungsarbeiten zuwartet, desto umfagreicher werden erfahrungsgemäss die Reparaturen.
+
 Duschen am Arbeitsplatz
 Ich mache am Arbeitsplatz eine kleine Sport- oder Strandtasche mit allem nötigen parat. Glücklich, wer eine eigentliche Garderobe mit abschliessbarem Schrank hat.
 
