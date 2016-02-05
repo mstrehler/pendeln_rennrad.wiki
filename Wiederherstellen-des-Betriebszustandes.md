@@ -1,1 +1,1 @@
-xxx
+Das Rennrad muss regelmässig gewartet werden. Kleine Reperaturen deshalb gleich am Abend machen, am Wochenenden oder freien Tagen einen umfassenden Check (Bremsen, Kette) und Unterhaltsarbeiten. Je länger man mit Wartungsarbeiten zuwartet, desto umfagreicher werden erfahrungsgemäss die Reparaturen.
