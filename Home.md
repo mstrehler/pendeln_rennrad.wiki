@@ -6,14 +6,6 @@ Bei voller Arbeit noch genügend Zeit für Rennrad-Training aufzubringen ist ein
 * Keine Abhängigkeit von öffentlichem Verkehr.
 
 Arbeitswegsicherheit
-Einhalten von Verkehrsregeln
-Ein wichtiger Punkt zur Risikosenkung scheint mir das Einhalten der Verkehrsregeln. Der Arbeitsweg ist i.d.R. nicht ein idealer Velo-Weg. Oft ist der Verkehr nicht entflochten und das Verkehrsaufkommen ist gross. Zudem sind Autopendler oft gestresst, abgelenkt, müde.  Das peinliche Einhalten von Verkehrsregeln scheint mir aus folgenden Gründen angepasst:
-•	Das Risiko wird erheblich gemindert. Man wird für die anderen Verkehrsteilnehmer berechenbarer.
-•	Man provoziert keine anderen Verkehrsteilnehmer.
-•	Sollte tatsächlich etwas passieren, ist man rechtlich auf der sicheren Seite.
-Helm
-
-Licht/Reflektoren
 
 Planungssicherheit
 Pannensicherheit Rennvelo.
