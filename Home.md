@@ -18,9 +18,7 @@ Licht/Reflektoren
 Planungssicherheit
 Pannensicherheit Rennvelo.
 Möglichkeit der Reparatur unterwegs oder am Zielort (Arbeitsplatz, zu Hause). Möglichkeit einer Alternative (ÖV, Taxi).
-Reparatur am Arbeitsort
-Gelegentlich passiert einem etwas auf dem Weg zur Arbeit. Wenn man das Rennvelo dann reparieren kann, erspart man sich viel umtriebe (Transport des nicht mehr fahrtauglcihen Rades nach Hause, dortige Reparatur). Kleine Reparaturen wie platter Reifen usw. macht man am besten in einer Arbeitsplause oder über Mittag.
-Regeneration, Wiederherstellen des Betriebszustand
+
 Wenn man jeden Tag eine sportliche Leistung erbringen muss, stellt sich die Frage nach einer entsprechenden Regeneration. Wenn die Regeneration ausbleibt, fehlt irgendwann die Leistung.
 Nahrungs- und Flüssigkeitsaufnahme: Auf eine entsprechende Menge an Kohlenhydraten und Proteinen (Muskelreparatur) muss geachtet werden. Den Flüssigkeitsverlust muss ausgeglichen werden.
 Alkohol verzögert die Regeneration. Man sollte deshalb darauf verzichten.
